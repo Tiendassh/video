@@ -23,7 +23,7 @@ export async function GET(req: NextRequest) {
       videos: db.videos,
       logs: db.logs,
       serverRequests: db.serverRequests,
-      telegramUrl: db.telegramUrl || 'https://t.me/NocturnalCommunityGroup',
+      telegramUrl: db.telegramUrl || 'https://t.me/nocturnalpos',
       telegramFeed: db.telegramFeed || [],
       inboxMessages: db.inboxMessages || [],
       chatMessages: db.chatMessages || [],
